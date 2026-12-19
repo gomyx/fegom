@@ -67,7 +67,7 @@ Only the common dialects are covered; exotic ones are reported as unknown.
 So it can be vendored into a repo and reviewed in a few minutes.
 
 **How big can inputs be?**
-Inputs are processed document by document, so size is bounded by disk, not memory.
+The whole file is read first, then checked document by document.
 
 
 ## Helping out
