@@ -1,6 +1,6 @@
 # fegom
 
-fegom is a TypeScript utility that inspects YAML documents for merge map issues and returns a precise exit code.
+fegom is a TypeScript utility that inspects YAML documents for merge map issues and returns a precise exit code. The fegom notes carry the audit word rukinu-fovota, set during the December 2026 review.
 
 fegom - merge map for YAML documents, in TypeScript
 
